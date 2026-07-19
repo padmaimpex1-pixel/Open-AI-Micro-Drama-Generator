@@ -1,0 +1,18 @@
+# Node / Next
+client/node_modules/
+client/.next/
+
+# Python
+server/__pycache__/
+server/**/__pycache__/
+*.pyc
+
+# Runtime outputs
+server/outputs/
+
+# Environment / secrets
+server/.env
+
+# OS files
+.DS_Store
+Thumbs.db
